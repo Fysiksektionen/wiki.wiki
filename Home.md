@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-<syntaxhighlight lang="python">
+```python
 n = int(input('Type a number, and its factorial will be printed: '))
 
 if n < 0:
@@ -12,4 +12,4 @@ for i in range(2, n + 1):
     fact *= i
 
 print(fact)
-</syntaxhighlight>
+```
